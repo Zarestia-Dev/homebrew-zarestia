@@ -18,9 +18,10 @@ AUTHOR="Zarestia-Dev"
 REPO="rclone-manager"
 BUNDLE_NAME="RClone Manager"
 
-# Get latest version from GitHub API
+# Get the newest stable desktop version from GitHub API. /releases/latest can be a
+# server release (server-v<version>), so take the newest v<major>.<minor>.<patch> tag.
 echo -e "${GREEN}Fetching latest version from GitHub...${NC}"
-VERSION=$(curl -s "https://api.github.com/repos/${AUTHOR}/${REPO}/releases/latest" | grep '"tag_name":' | sed -E 's/.*"v?([^"]+)".*/\1/')
+VERSION=$(curl -s "https://api.github.com/repos/${AUTHOR}/${REPO}/releases?per_page=30" | grep -Eo '"tag_name": *"v[0-9]+\.[0-9]+\.[0-9]+"' | head -n 1 | sed -E 's/.*"v([^"]+)"/\1/')
 
 if [ -z "$VERSION" ]; then
     echo -e "${RED}Error: Could not fetch latest version from GitHub API${NC}"
@@ -31,10 +32,9 @@ echo -e "${GREEN}=== Homebrew Cask Release Script ===${NC}"
 echo -e "Version: ${YELLOW}${VERSION}${NC}"
 echo ""
 
-# Define GitHub variables
-GITHUB_ASSET_PREFIX="RClone.Manager"
-ARM64_DMG_FILE="${GITHUB_ASSET_PREFIX}_${VERSION}_aarch64.dmg"
-X64_DMG_FILE="${GITHUB_ASSET_PREFIX}_${VERSION}_x64.dmg"
+# Define GitHub variables (release files are rclone-manager-<version>-<os>-<x64|arm64> from 0.3.8 on)
+ARM64_DMG_FILE="${APP_NAME}-${VERSION}-macos-arm64.dmg"
+X64_DMG_FILE="${APP_NAME}-${VERSION}-macos-x64.dmg"
 ARM64_DMG_URL="https://github.com/${AUTHOR}/${REPO}/releases/download/v${VERSION}/${ARM64_DMG_FILE}"
 X64_DMG_URL="https://github.com/${AUTHOR}/${REPO}/releases/download/v${VERSION}/${X64_DMG_FILE}"
 

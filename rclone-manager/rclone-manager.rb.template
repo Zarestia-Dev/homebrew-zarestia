@@ -5,12 +5,12 @@ cask "rclone-manager" do
   on_arm do
     sha256 "{{ARM64_SHA256}}"
 
-    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/RClone.Manager_#{version}_aarch64.dmg"
+    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/rclone-manager-#{version}-macos-arm64.dmg"
   end
   on_intel do
     sha256 "{{X64_SHA256}}"
 
-    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/RClone.Manager_#{version}_x64.dmg"
+    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/rclone-manager-#{version}-macos-x64.dmg"
   end
 
   name "RClone Manager"
