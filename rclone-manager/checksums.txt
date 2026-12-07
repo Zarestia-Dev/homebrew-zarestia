@@ -1,10 +1,10 @@
-RClone Manager v0.3.7 Checksums
+RClone Manager v0.3.8 Checksums
 ======================================
 
 ARM64 (Apple Silicon):
-  File: RClone.Manager_0.3.7_aarch64.dmg
-  SHA256: 7e32b7b7a7b32ea2f1f604b3bbd49d1d34929eaf7636af6c211da7dae92a3b47
+  File: rclone-manager-0.3.8-macos-arm64.dmg
+  SHA256: 20c26d3d8849f89dc931ba71ba806f1c2353b934bd49ac91a34f1a4a03aab087
 
 Intel (x86_64):
-  File: RClone.Manager_0.3.7_x64.dmg
-  SHA256: 356f64ba85bbef4caa8b4d511890da3435f82f00fb29a125f882328e613fef92
+  File: rclone-manager-0.3.8-macos-x64.dmg
+  SHA256: 40dee840a71c72e6092cadabc48ad72efc2e08e7b460e880d53291f426e75bea

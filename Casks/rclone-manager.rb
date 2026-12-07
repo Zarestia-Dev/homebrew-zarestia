@@ -1,16 +1,16 @@
 # AUTO-GENERATED FILE. DO NOT EDIT!
 cask "rclone-manager" do
-  version "0.3.7"
+  version "0.3.8"
 
   on_arm do
-    sha256 "7e32b7b7a7b32ea2f1f604b3bbd49d1d34929eaf7636af6c211da7dae92a3b47"
+    sha256 "20c26d3d8849f89dc931ba71ba806f1c2353b934bd49ac91a34f1a4a03aab087"
 
-    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/RClone.Manager_#{version}_aarch64.dmg"
+    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/rclone-manager-#{version}-macos-arm64.dmg"
   end
   on_intel do
-    sha256 "356f64ba85bbef4caa8b4d511890da3435f82f00fb29a125f882328e613fef92"
+    sha256 "40dee840a71c72e6092cadabc48ad72efc2e08e7b460e880d53291f426e75bea"
 
-    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/RClone.Manager_#{version}_x64.dmg"
+    url "https://github.com/Zarestia-Dev/rclone-manager/releases/download/v#{version}/rclone-manager-#{version}-macos-x64.dmg"
   end
 
   name "RClone Manager"
